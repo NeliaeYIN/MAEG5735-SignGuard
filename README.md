@@ -46,11 +46,6 @@ Project_TrafficSign_CNN/
 ├── results/                 metrics (json/csv), probability dumps, training logs
 ├── figures/                 report figures (fig01 … fig14)
 ├── demo/                    signguard_demo.mp4 + per-frame log
-├── docs/
-│   ├── PPT_Slide_Content_EN.md     slide-by-slide text + speaker notes + timing
-│   ├── Presentation_Script_EN.docx 3-minute script (EN + 中文对照 + 发音提示)
-│   ├── Presentation_Guide_CN.md    评分点拆解、录屏步骤、Q&A 预案
-│   └── References.md               verified reference list
 └── tools/                   dataset downloader, docx builder
 ```
 
