@@ -2,7 +2,7 @@
 
 Course project for **MAEG5735 Applied Computational Intelligence** (CUHK, 2026–27 Term 1).
 
-A small CNN (198 k parameters, 0.79 MB) that recognises 43 German traffic-sign classes from
+A small CNN (198 k parameters, 0.79 MB) that recognises 43 traffic-sign classes from
 48×48 crops, trained with physics-inspired degradations, and wrapped in a calibrated
 decision layer that can reject uncertain frames instead of guessing.
 
