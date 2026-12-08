@@ -39,9 +39,7 @@ Project_TrafficSign_CNN/
 │   ├── evaluate.py          accuracy, robustness sweep, ECE, risk–coverage, latency
 │   ├── gradcam.py           Grad-CAM on the last conv stage
 │   ├── temporal_eval.py     single-frame vs 3-/5-frame voting under flicker
-│   ├── pipeline.py          ROI proposal + classifier + voting + ACCEPT/CHECK
-│   ├── make_demo_video.py   renders the demo video with live inference HUD
-│   └── figures.py           every figure used in the report (16:9, 200 dpi)
+│   └── pipeline.py          ROI proposal + classifier + voting + ACCEPT/CHECK
 ├── models/                  SGNet weights, 0.79 MB / 2.24 MB (the 15 MB MLP baseline is not committed)
 ├── results/                 metrics (json/csv), probability dumps, training logs
 ├── figures/                 report figures (fig01 … fig14)
@@ -59,8 +57,6 @@ python src/train.py --model sgnet --aug degrade --epochs 25 --batch 256 --tag sg
 python src/evaluate.py --tag sgnet_degrade
 python src/temporal_eval.py sgnet_degrade
 python src/gradcam.py --tag sgnet_degrade
-python src/make_demo_video.py --tag sgnet_degrade
-python src/figures.py --part all
 ```
 
 ### Dataset (not stored in this repo)
