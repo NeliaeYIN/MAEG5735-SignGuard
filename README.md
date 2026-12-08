@@ -109,9 +109,3 @@ split; a threshold chosen for a ≤2 % selective error budget routes uncertain f
 - The demo scene is synthesised (procedurally rendered road + real GTSRB sign crops),
   because GTSRB provides still images rather than video.
 - Latency measured with PyTorch on one CPU thread; INT8/ONNX deployment would be faster.
-
-## Links (fill in before submission)
-
-- Demo video: `[YouTube unlisted link]`
-- Code: `[GitHub / Drive link]`
-- Slides: `[Drive link]`
