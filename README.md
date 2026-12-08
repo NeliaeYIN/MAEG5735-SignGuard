@@ -87,8 +87,6 @@ data/gtsrb/GT-final_test.csv
 
 3. Then run `python src/data.py` — it writes the 48x48 cache and the 35,289 / 3,920 / 12,630 split.
 
-Training on an RTX 5060 Ti takes about 6 minutes per model (CPU: about 15 s/epoch with the
-full degradation pipeline).
 
 `models/mlp_basic.pt` (15 MB) is not included in this repository. Reproduce it with `python src/train.py --model mlp --aug basic --tag mlp_basic`.
 
