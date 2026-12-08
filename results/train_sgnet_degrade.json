@@ -1,0 +1,25 @@
+{
+  "tag": "sgnet_degrade",
+  "model": "sgnet",
+  "aug": "degrade",
+  "epochs": 25,
+  "device": "cuda",
+  "best_val_acc": 0.999234693877551,
+  "best_epoch": 17,
+  "params": 198307,
+  "size_mb": 0.793228,
+  "train_seconds": 376.4715692996979,
+  "config": {
+    "model": "sgnet",
+    "aug": "degrade",
+    "epochs": 25,
+    "batch": 256,
+    "lr": 0.003,
+    "wd": 0.0005,
+    "seed": 42,
+    "threads": 16,
+    "device": "auto",
+    "limit": 0,
+    "tag": "sgnet_degrade"
+  }
+}

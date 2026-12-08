@@ -1,0 +1,27 @@
+[sgnet_none] device=cuda params=198.3k size=0.79MB train=35289 val=3920 epochs=25 batch=256
+  ep01 loss=2.891 acc=0.3251 val_loss=1.812 val_acc=0.5464 7.5s *
+  ep02 loss=1.640 acc=0.7152 val_loss=0.899 val_acc=0.7992 2.6s *
+  ep03 loss=0.972 acc=0.9116 val_loss=0.536 val_acc=0.8832 2.6s *
+  ep04 loss=0.776 acc=0.9591 val_loss=0.341 val_acc=0.9309 2.6s *
+  ep05 loss=0.699 acc=0.9755 val_loss=0.398 val_acc=0.9184 2.6s
+  ep06 loss=0.648 acc=0.9869 val_loss=0.258 val_acc=0.9781 2.6s *
+  ep07 loss=0.607 acc=0.9939 val_loss=0.182 val_acc=0.9773 2.6s
+  ep08 loss=0.586 acc=0.9971 val_loss=0.155 val_acc=0.9936 2.6s *
+  ep09 loss=0.571 acc=0.9976 val_loss=0.112 val_acc=0.9946 2.5s *
+  ep10 loss=0.561 acc=0.9989 val_loss=0.127 val_acc=0.9944 2.5s
+  ep11 loss=0.551 acc=0.9993 val_loss=0.120 val_acc=0.9972 2.5s *
+  ep12 loss=0.544 acc=0.9996 val_loss=0.110 val_acc=0.9980 2.5s *
+  ep13 loss=0.541 acc=0.9996 val_loss=0.092 val_acc=0.9972 2.6s
+  ep14 loss=0.536 acc=0.9998 val_loss=0.129 val_acc=0.9969 2.5s
+  ep15 loss=0.532 acc=0.9999 val_loss=0.101 val_acc=0.9985 2.6s *
+  ep16 loss=0.530 acc=0.9999 val_loss=0.097 val_acc=0.9987 2.6s *
+  ep17 loss=0.528 acc=0.9999 val_loss=0.104 val_acc=0.9990 2.6s *
+  ep18 loss=0.525 acc=1.0000 val_loss=0.088 val_acc=0.9977 2.6s
+  ep19 loss=0.523 acc=0.9999 val_loss=0.094 val_acc=0.9990 2.6s
+  ep20 loss=0.522 acc=1.0000 val_loss=0.093 val_acc=0.9987 2.6s
+  ep21 loss=0.522 acc=1.0000 val_loss=0.093 val_acc=0.9990 2.6s
+  ep22 loss=0.520 acc=1.0000 val_loss=0.094 val_acc=0.9987 2.5s
+  ep23 loss=0.520 acc=1.0000 val_loss=0.090 val_acc=0.9987 2.6s
+  ep24 loss=0.519 acc=1.0000 val_loss=0.088 val_acc=0.9987 2.5s
+  ep25 loss=0.519 acc=1.0000 val_loss=0.088 val_acc=0.9987 2.5s
+[sgnet_none] best val acc 0.9990 @ep17  total 69s

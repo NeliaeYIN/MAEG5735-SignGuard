@@ -1,0 +1,25 @@
+{
+  "tag": "wide_degrade",
+  "model": "wide",
+  "aug": "degrade",
+  "epochs": 25,
+  "device": "cuda",
+  "best_val_acc": 0.9994897959183674,
+  "best_epoch": 18,
+  "params": 560942,
+  "size_mb": 2.243768,
+  "train_seconds": 438.0884659290314,
+  "config": {
+    "model": "wide",
+    "aug": "degrade",
+    "epochs": 25,
+    "batch": 256,
+    "lr": 0.003,
+    "wd": 0.0005,
+    "seed": 42,
+    "threads": 16,
+    "device": "auto",
+    "limit": 0,
+    "tag": "wide_degrade"
+  }
+}

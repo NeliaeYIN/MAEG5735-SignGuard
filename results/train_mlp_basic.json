@@ -1,0 +1,23 @@
+{
+  "tag": "mlp_basic",
+  "model": "mlp",
+  "aug": "basic",
+  "epochs": 22,
+  "best_val_acc": 0.9744897959183674,
+  "best_epoch": 22,
+  "params": 3681835,
+  "size_mb": 14.72734,
+  "train_seconds": 315.81171703338623,
+  "config": {
+    "model": "mlp",
+    "aug": "basic",
+    "epochs": 22,
+    "batch": 128,
+    "lr": 0.003,
+    "wd": 0.0005,
+    "seed": 42,
+    "threads": 7,
+    "limit": 0,
+    "tag": "mlp_basic"
+  }
+}
