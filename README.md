@@ -46,7 +46,7 @@ Project_TrafficSign_CNN/
 ├── results/                 metrics (json/csv), probability dumps, training logs
 ├── figures/                 report figures (fig01 … fig14)
 ├── demo/                    signguard_demo.mp4 + per-frame log
-└── tools/                   dataset downloader, docx builder
+└── tools/                   dataset downloader
 ```
 
 ## How to reproduce
