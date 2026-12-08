@@ -43,7 +43,7 @@ Project_TrafficSign_CNN/
 ├── models/                  SGNet weights, 0.79 MB / 2.24 MB (the 15 MB MLP baseline is not committed)
 ├── results/                 metrics (json/csv), probability dumps, training logs
 ├── figures/                 report figures (fig01 … fig14)
-├── demo/                    signguard_demo.mp4 + per-frame log
+├── demo/                    demo.mp4
 └── tools/                   dataset downloader
 ```
 
